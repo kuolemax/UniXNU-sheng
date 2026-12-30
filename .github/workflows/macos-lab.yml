@@ -276,8 +276,8 @@ jobs:
 
       - name: Point ShengUfs root layout at unixnu
         run: |
-          sed -i '' 's/static const char wanted\[\] = "userdata";/static const char wanted[] = "unixnu";/' drivers/ShengUfs/RootLayout.h
-          grep -n 'wanted\[\]' drivers/ShengUfs/RootLayout.h
+          sed -i '' 's/static const char wanted\[\] = "userdata";/static const char wanted[] = "unixnu";/' device/drivers/ShengUfs/RootLayout.h
+          grep -n 'wanted\[\]' device/drivers/ShengUfs/RootLayout.h
 
       - name: Build images
         id: build-images
